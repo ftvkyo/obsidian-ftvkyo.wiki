@@ -13,3 +13,10 @@ This plugin includes the following features:
   - Tag Tree and a list of notes accessed through it
 - `plan` Callout
 - Special note opening and creation logic
+
+### Commands
+
+There are currently 2 useful commands:
+
+- Copy a Wikilink to the current note
+- Create a unique note (see [special note opening and creation logic](<../Special-note-opening-and-creation-logic>))
