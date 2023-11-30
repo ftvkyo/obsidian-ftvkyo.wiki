@@ -1,5 +1,7 @@
 Welcome to the obsidian-ftvkyo wiki!
 
+The screenshots (look for 🖼️) are taken with the [Obsidian Nord](https://github.com/insanum/obsidian_nord) theme and with some personal CSS tweaks not included in the plugin.
+
 ## Features
 
 This plugin includes the following features:
@@ -13,6 +15,11 @@ This plugin includes the following features:
   - Tag Tree and a list of notes accessed through it
 - [`plan` Callout](<./Plan-Callout>)
 - [Special note opening and creation logic](<./Special-note-opening-and-creation-logic>)
+
+Note: there are "unique" and "periodic" notes.
+Some functionality between them is shared, but otherwise they are separate.
+For example, the [H1 titles](<./H1-titles>) feature currently only applies to unique notes.
+Paths to the directories with these notes are configured in the settings.
 
 ### Commands
 
