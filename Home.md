@@ -18,6 +18,8 @@ This plugin includes the following features:
 - [`plan` Callout](<./Plan-Callout>)
 - [Special note opening and creation logic](<./Special-note-opening-and-creation-logic>)
 
+There are also some [Ideas for improvement](<./Ideas-for-improvement>).
+
 Note: there are "unique" and "periodic" notes.
 Some functionality between them is shared, but otherwise they are separate.
 For example, the [H1 titles](<./H1-titles>) feature currently only applies to unique notes.
