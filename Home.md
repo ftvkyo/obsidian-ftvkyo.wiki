@@ -1,5 +1,7 @@
 Welcome to the obsidian-ftvkyo wiki!
 
+> **Note: the wiki can be outdated, and I don't have time for it at the moment as the set of available features is not stable yet and is subject to change.**
+
 The screenshots (look for 🖼️) are taken with the [Obsidian Nord](https://github.com/insanum/obsidian_nord) theme and with some personal CSS tweaks not included in the plugin.
 
 ![General view](https://github.com/ftvkyo/obsidian-ftvkyo/assets/17923271/958385bb-1f2b-4ad8-951b-3943860a27e2)
